@@ -1,0 +1,42 @@
+{
+	"identifier": "Level_1",
+	"uniqueIdentifer": "61c50eb0-e4f0-11f1-8021-9dcf6b8cd3fa",
+	"x": -112,
+	"y": -592,
+	"width": 1024,
+	"height": 192,
+	"bgColor": "#696A79",
+	"neighbourLevels": [],
+	"customFields" : {},
+	"layers": [
+		"Tiles.png"
+	],
+	"entities": {
+		"Player": [
+			{
+				"id": "Player",
+				"iid": "7daa52c0-e4f0-11f1-8021-6f777f57057a",
+				"layer": "Entities",
+				"x": 176,
+				"y": 112,
+				"width": 16,
+				"height": 16,
+				"color": 39387,
+				"customFields" : {}
+			}
+		],
+		"Battery": [
+			{
+				"id": "Battery",
+				"iid": "26376740-e4f0-11f1-8021-4bb8d9783709",
+				"layer": "Entities",
+				"x": 832,
+				"y": 112,
+				"width": 16,
+				"height": 16,
+				"color": 4098376,
+				"customFields" : {}
+			}
+		]
+	}
+}

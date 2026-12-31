@@ -1,0 +1,9 @@
+Ideas:
+
+    1. THEME: 
+        -> jungle platformer
+        -> speed based
+
+    2. Mechanics
+        * vine used to swing and gain speed
+        * slopes maybe...
